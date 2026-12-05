@@ -21,7 +21,6 @@ Hi! I'm **Ismail AJJAL**, a **Master's student in Advanced Machine Learning & Ap
   - End-to-End Business Intelligence & Data Warehouses (**SQL Server**, **Power BI**)
 -  **Latest Article:** [Run Claude Code with a Local Ollama Model — A Practical Guide](https://dev.to/ismailajjal/run-claude-code-with-a-local-ollama-model-a-practical-guide-8bp)
 
-> *"Without data, you're just another person with an opinion."* — **W. Edwards Deming**
 
 </td>
     <td width="44%" valign="middle" align="center">
