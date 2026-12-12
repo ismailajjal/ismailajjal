@@ -6,7 +6,7 @@
 <br/>
 
 <!-- 1. About Me -->
-### 👨‍💻 About Me
+###  About Me
 
 <table>
   <tr>
@@ -40,30 +40,26 @@ me.say_hi()
 <br/>
 
 <!-- 2. Education -->
-### 🎓 Education
+###  Education
 
 <div align="center">
 
-| | Degree & Institution |
+| | Education |
 | :---: | :--- |
 | 🏛️ | **Master's — Advanced Machine Learning & Applications (MLAA)**<br>*Faculty of Sciences Dhar El Mahraz (FSDM) — Fès, Morocco*<br>📅 2025 – Present |
-| 🏛️ | **Bachelor's — Data Engineering & Software Development**<br>*Faculty of Sciences and Techniques (FSTH) — Al Hoceima, Morocco*<br>📅 2024 – 2025 |
-| 🏛️ | **DEUST — Mathematics, Computer Science & Physics (MIP)**<br>*Faculty of Sciences and Techniques (FSTH) — Al Hoceima, Morocco*<br>📅 2022 – 2024 |
 
 </div>
 
 <br/>
 
 <!-- 3. Experience -->
-### 💼 Experience
+###  Experience
 
 <div align="center">
 
 | | Role & Impact |
 | :---: | :--- |
 | 🚢 | **Data Collection & Analysis Intern — ADIL Maritime Logistics**<br>*Armas Trasmediterranea Subcontractor — Port of Al Hoceima • June – Sept. 2025*<br>• Structured & cleaned maritime traffic data (passengers, vehicles, trailers) with Excel & Python<br>• Built interactive Power BI dashboards to track operational KPIs during *Opération Marhaba* |
-| ✍️ | **Technical Writer — Dev.to**<br>*Published Guide • [Run Claude Code with a Local Ollama Model](https://dev.to/ismailajjal/run-claude-code-with-a-local-ollama-model-a-practical-guide-8bp)*<br>• Practical tutorial on running AI coding agents with local open-source LLMs via Ollama |
-
 </div>
 
 <br/>
@@ -71,7 +67,7 @@ me.say_hi()
 <!-- 4. Tech Stack -->
 ### 🛠️ Tech Stack
 
-#### 🧠 ML / Deep Learning
+####  ML / Deep Learning
 <p>
   <img src="https://img.shields.io/badge/PYTORCH-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
   <img src="https://img.shields.io/badge/TENSORFLOW-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow" />
@@ -81,7 +77,7 @@ me.say_hi()
   <img src="https://img.shields.io/badge/SPARK_MLLIB-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white" alt="Spark MLlib" />
 </p>
 
-#### 💬 NLP & Generative AI
+####  NLP & Generative AI
 <p>
   <img src="https://img.shields.io/badge/LANGCHAIN-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
   <img src="https://img.shields.io/badge/OLLAMA-000000?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama" />
@@ -90,7 +86,7 @@ me.say_hi()
   <img src="https://img.shields.io/badge/NLTK_&_NER-FF8C42?style=for-the-badge" alt="NLTK & NER" />
 </p>
 
-#### ⚙️ Big Data & Data Science
+####  Big Data & Data Science
 <p>
   <img src="https://img.shields.io/badge/APACHE_SPARK-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white" alt="Apache Spark" />
   <img src="https://img.shields.io/badge/DELTA_LAKE-00ADD4?style=for-the-badge&logo=databricks&logoColor=white" alt="Delta Lake" />
@@ -99,14 +95,14 @@ me.say_hi()
   <img src="https://img.shields.io/badge/NUMPY-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
 </p>
 
-#### 📊 BI & Visualization
+####  BI & Visualization
 <p>
   <img src="https://img.shields.io/badge/POWER_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI" />
   <img src="https://img.shields.io/badge/SSIS_&_SSAS-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="SSIS & SSAS" />
   <img src="https://img.shields.io/badge/DAX_&_MDX-FF8C42?style=for-the-badge" alt="DAX & MDX" />
 </p>
 
-#### 🗄️ Databases
+####  Databases
 <p>
   <img src="https://img.shields.io/badge/MYSQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
   <img src="https://img.shields.io/badge/SQL_SERVER-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
@@ -114,7 +110,7 @@ me.say_hi()
   <img src="https://img.shields.io/badge/NEO4J-008CC1?style=for-the-badge&logo=neo4j&logoColor=white" alt="Neo4j" />
 </p>
 
-#### ☁️ Development, Cloud & DevOps
+####  Development, Cloud & DevOps
 <p>
   <img src="https://img.shields.io/badge/FASTAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
   <img src="https://img.shields.io/badge/DJANGO-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django" />
@@ -126,7 +122,7 @@ me.say_hi()
   <img src="https://img.shields.io/badge/GIT_&_LINUX-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git & Linux" />
 </p>
 
-#### 💻 Languages
+####  Languages
 <p>
   <img src="https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
@@ -138,7 +134,7 @@ me.say_hi()
 <br/>
 
 <!-- 5. Connect With Me -->
-### 🌐 Connect With Me
+###  Connect With Me
 
 <div align="center">
   <a href="https://ismailajjal.github.io" target="_blank">
