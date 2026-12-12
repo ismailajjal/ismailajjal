@@ -31,47 +31,63 @@
       <path d="M 32 0 L 0 0 0 32" fill="none" stroke="rgba(255,140,66,0.06)" stroke-width="1"/>
     </pattern>
 
+    <clipPath id="bannerReveal">
+      <rect x="0" y="0" width="1200" height="0">
+        <animate attributeName="height" values="0;11;23;35;47;59;70;82;94;106;118;130;141;153;165;177;189;200;212;224;236;248;260" keyTimes="0.0;0.0455;0.0909;0.1364;0.1818;0.2273;0.2727;0.3182;0.3636;0.4091;0.4545;0.5;0.5455;0.5909;0.6364;0.6818;0.7273;0.7727;0.8182;0.8636;0.9091;0.9545;1.0" dur="2.2s" calcMode="discrete" fill="freeze"/>
+      </rect>
+    </clipPath>
+
     <style>
       .title { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; font-weight: 800; font-size: 54px; letter-spacing: -1px; fill: #f8fafc; }
       .subtitle { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 16px; letter-spacing: 2px; fill: #cbd5e1; }
       .tag { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13px; fill: #ff8c42; }
-      .scanline { animation: scan 5s linear infinite; }
       .pulse { animation: pulseGlow 3.2s ease-in-out infinite; }
-      .float1 { animation: floatY 4s ease-in-out infinite; }
-      @keyframes scan {
-        0% { transform: translateY(-20px); opacity: 0; }
-        15% { opacity: 0.45; }
-        85% { opacity: 0.45; }
-        100% { transform: translateY(270px); opacity: 0; }
-      }
       @keyframes pulseGlow {
         0%, 100% { opacity: 0.75; }
         50% { opacity: 1; }
       }
-      @keyframes floatY {
-        0%, 100% { transform: translateY(0px); }
-        50% { transform: translateY(-6px); }
-      }
     </style>
   </defs>
 
+  <!-- Background Frame -->
   <rect width="1200" height="260" rx="18" fill="url(#bgGrad)"/>
   <rect width="1200" height="260" rx="18" fill="url(#gridPattern)"/>
   <rect width="1200" height="260" rx="18" fill="url(#glowLeft)"/>
   <rect width="1200" height="260" rx="18" fill="url(#glowRight)"/>
   <rect x="1.5" y="1.5" width="1197" height="257" rx="17" fill="none" stroke="url(#neonGrad)" stroke-width="2" stroke-opacity="0.55"/>
-  <rect class="scanline" x="2" y="0" width="1196" height="2" fill="url(#neonGrad)" opacity="0.35"/>
 
-  <g transform="translate(64, 42)">
-    <rect width="310" height="28" rx="14" fill="rgba(255,140,66,0.1)" stroke="rgba(255,140,66,0.45)" stroke-width="1"/>
-    <circle cx="18" cy="14" r="4.5" fill="#10b981" class="pulse"/>
-    <text x="32" y="18.5" font-family="ui-monospace, Menlo, monospace" font-size="12" fill="#e2e8f0" font-weight="600">OPEN FOR PFE INTERNSHIP • FEB 2027</text>
+  <!-- Progressively Revealed Content -->
+  <g clip-path="url(#bannerReveal)">
+    <g transform="translate(64, 42)">
+      <rect width="310" height="28" rx="14" fill="rgba(255,140,66,0.1)" stroke="rgba(255,140,66,0.45)" stroke-width="1"/>
+      <circle cx="18" cy="14" r="4.5" fill="#10b981" class="pulse"/>
+      <text x="32" y="18.5" font-family="ui-monospace, Menlo, monospace" font-size="12" fill="#e2e8f0" font-weight="600">OPEN FOR PFE INTERNSHIP • FEB 2027</text>
+    </g>
+
+    <text x="64" y="130" class="title">ISMAIL <tspan fill="url(#neonGrad)" filter="url(#glowFilter)">AJJAL</tspan></text>
+    <text x="66" y="168" class="subtitle">[ DATA SCIENCE • AI ENGINEERING • NLP &amp; BIG DATA ]</text>
+
+    <rect x="64" y="196" width="520" height="3" rx="1.5" fill="url(#neonGrad)"/>
+    <text x="64" y="224" class="tag">~/ismailajjal.github.io  •  15+ AI, NLP &amp; Big Data Projects</text>
+
+    <g transform="translate(880, 48)">
+      <rect width="256" height="164" rx="14" fill="rgba(13,10,18,0.88)" stroke="rgba(217,70,239,0.45)" stroke-width="1.2"/>
+      <circle cx="20" cy="18" r="4.5" fill="#ff5f56"/>
+      <circle cx="36" cy="18" r="4.5" fill="#ffbd2e"/>
+      <circle cx="52" cy="18" r="4.5" fill="#27c93f"/>
+      <text x="72" y="22" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#94a3b8">highlights.json</text>
+      <line x1="12" y1="34" x2="244" y2="34" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+
+      <text x="18" y="60" font-family="ui-monospace, Menlo, monospace" font-size="13" fill="#94a3b8">"ner_f1": <tspan fill="#ff8c42" font-weight="700">"95.32%"</tspan>,</text>
+      <text x="18" y="86" font-family="ui-monospace, Menlo, monospace" font-size="13" fill="#94a3b8">"lstm_r2": <tspan fill="#ff4d4d" font-weight="700">"0.9984"</tspan>,</text>
+      <text x="18" y="112" font-family="ui-monospace, Menlo, monospace" font-size="13" fill="#94a3b8">"xgboost": <tspan fill="#d946ef" font-weight="700">"97.4%"</tspan>,</text>
+      <text x="18" y="138" font-family="ui-monospace, Menlo, monospace" font-size="13" fill="#94a3b8">"focus": <tspan fill="#10b981" font-weight="700">"RAG &amp; Spark"</tspan></text>
+    </g>
   </g>
 
-  <text x="64" y="130" class="title">ISMAIL <tspan fill="url(#neonGrad)" filter="url(#glowFilter)">AJJAL</tspan></text>
-  <text x="66" y="168" class="subtitle">[ DATA SCIENCE • AI ENGINEERING • NLP &amp; BIG DATA ]</text>
-
-  <rect x="64" y="196" width="520" height="3" rx="1.5" fill="url(#neonGrad)"/>
-  <text x="64" y="224" class="tag">~/ismailajjal.github.io  •  Master MLAA @ FSDM Fès</text>
-
+  <!-- Descending Neon Reveal Bar -->
+  <rect x="2" y="0" width="1196" height="3" fill="url(#neonGrad)" opacity="0.9">
+    <animate attributeName="y" values="0;11;23;35;47;59;70;82;94;106;118;130;141;153;165;177;189;200;212;224;236;248;260" keyTimes="0.0;0.0455;0.0909;0.1364;0.1818;0.2273;0.2727;0.3182;0.3636;0.4091;0.4545;0.5;0.5455;0.5909;0.6364;0.6818;0.7273;0.7727;0.8182;0.8636;0.9091;0.9545;1.0" dur="2.2s" calcMode="discrete" fill="freeze"/>
+    <animate attributeName="opacity" values="0.95;0.95;0" keyTimes="0;0.95;1" dur="2.2s" fill="freeze"/>
+  </rect>
 </svg>
