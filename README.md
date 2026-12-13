@@ -132,6 +132,19 @@ me.say_hi()
 </p>
 
 <br/>
+<!-- GitHub Analytics -->
+### 📊 GitHub Analytics
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=ismailajjal&show_icons=true&bg_color=07050a&title_color=ff8c42&icon_color=ff4d4d&text_color=e2e8f0&border_color=3b1f2b" height="170" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ismailajjal&layout=compact&bg_color=07050a&title_color=d946ef&text_color=e2e8f0&border_color=3b1f2b" height="170" alt="Top Languages" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ismailajjal&background=07050a&border=3b1f2b&stroke=3b1f2b&ring=ff8c42&fire=ff4d4d&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=ff8c42&sideLabels=d946ef&dates=94a3b8" alt="GitHub Streak" />
+</div>
 
 <!-- 5. Connect With Me -->
 ###  Connect With Me
