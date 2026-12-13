@@ -133,7 +133,7 @@ me.say_hi()
 
 <br/>
 <!-- GitHub Analytics -->
-### 📊 GitHub Analytics
+###  GitHub Analytics
 
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=ismailajjal&show_icons=true&bg_color=07050a&title_color=ff8c42&icon_color=ff4d4d&text_color=e2e8f0&border_color=3b1f2b" height="170" alt="GitHub Stats" />
